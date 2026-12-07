@@ -1,0 +1,19 @@
+-KEYMAP NANO-
+Ctrl:
++ K: cut current lile / cut select text
++ U: Paste (uncut text)
++ A: beginning of line
++ E: end of line
++ V: next page
++ Y: previous page
++ W: search text
++ \: find and replace
++ D: delete char under cursor
+
+Alt:
++ 6: copy select text
++ U: Undo
++ E: Redo
++ \: beginning of file
++ /: End of file
++ A: start selecting text
